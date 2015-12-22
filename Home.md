@@ -23,5 +23,5 @@ gozeer.translate.CreateKey("language.string.key","Default Value with {0} to {1} 
 
 ### Entity Framework Model Attribute
 
-<require(errorMessage:="$translate(key:'language.string.key',default:'Default Value');")>
+require(errorMessage:="$translate(key:'language.string.key',default:'Default Value');")
 public property PropName as string
