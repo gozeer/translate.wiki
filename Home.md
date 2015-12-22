@@ -1,10 +1,10 @@
 # Install
 
-` Private Sub MvcApplication_BeginRequest(sender As Object, e As EventArgs) Handles Me.BeginRequest
-        
+` 
+Private Sub MvcApplication_BeginRequest(sender As Object, e As EventArgs) Handles Me.BeginRequest
         Response.Filter = New gozeer.translate.TranslateManager(Response.Filter, 'en-us')
-
-  End Sub`
+End Sub
+`
 
 # How To Use
 
@@ -15,9 +15,11 @@ $translate(key:'language.string.key',default:'Default Value with {0} to {1} para
 
 ### VB.NET
 
+`
 gozeer.translate.CreateKey("language.string.key","Default Value")
 or
 gozeer.translate.CreateKey("language.string.key","Default Value with {0} to {1} parameter",new string(){"source","target"})
+`
 
 ### Entity Framework Model Attribute
 
